@@ -199,8 +199,8 @@ export const featuredDishes: FeaturedDish[] = [
     name: "Parrillada",
     description: "Chef's selection, straight off the grill",
     tag: "For the Table",
-    image: "/assets/food/gallery/parrillada-board.webp",
-    alt: "Parrillada board of grilled steak, chicken, chorizo, arepas and yuca with rice and red beans",
+    image: "/assets/food/parrillada.jpg",
+    alt: "Parrillada board of grilled steak, chicken, chorizo and green onions with rice, vegetables and arepas",
   },
   {
     name: "Homemade Guacamole",

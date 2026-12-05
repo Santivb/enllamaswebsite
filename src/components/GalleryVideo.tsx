@@ -36,6 +36,10 @@ export default function GalleryVideo({ src, poster, width, height, label }: Gall
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    // Inside a horizontal strip, clips off to the side are clipped by the strip
+    // and never count as near, so they would pop in blank while swiping. Watching
+    // the whole strip loads its posters together.
+    const target = el.closest("[data-poster-group]") ?? el;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -45,7 +49,7 @@ export default function GalleryVideo({ src, poster, width, height, label }: Gall
       },
       { rootMargin: "800px 0px" }
     );
-    observer.observe(el);
+    observer.observe(target);
     return () => observer.disconnect();
   }, []);
 

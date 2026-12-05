@@ -10,33 +10,35 @@ export const metadata = pageMeta(
   "Photos from the En Llamas 87 kitchen: parrillada, carne asada tacos, fajitas, empanadas, quesadillas and catering trays. 885 Hempstead Tpke, Franklin Square."
 );
 
-// Added 2026-12-01 and shown first. The first photo is the large lead tile.
-const NEW_PHOTOS = [
-  { src: "/assets/food/gallery/grilled-steak-board-avocado.webp", alt: "Sliced grilled steak on a board with sweet plantains, avocado, an arepa and pickled onions" },
-  { src: "/assets/food/gallery/quesadilla-sour-cream-salsa.webp", alt: "Quesadilla filled with grilled meat, peppers and onions, with sour cream and red salsa" },
-  { src: "/assets/food/gallery/mar-y-tierra-taco-salad.webp", alt: "Two Mar y Tierra taco salads with grilled steak and shrimp in crispy tortilla bowls" },
-  { src: "/assets/food/gallery/steak-ranchero-chicken-milanesa.webp", alt: "Steak ranchero and chicken milanesa plates with green rice, black beans, guacamole and pico de gallo" },
-  { src: "/assets/food/gallery/chicharron-chorizo-plate.webp", alt: "Chicharrón and chorizo with a green salad and a lime wedge" },
+// The newest batch, sent by the restaurant on 2026-12-01. Row by row, the owner's
+// photos with burned-in captions are spread out so they never sit side by side.
+// The first photo is the large lead tile.
+const LATEST_PHOTOS = [
   { src: "/assets/food/gallery/picada-platter.webp", alt: "Picada platter of fried pork, grilled steak, chicken, ribs and yuca over tostones" },
-  { src: "/assets/food/gallery/grilled-steak-board-maduros.webp", alt: "Grilled steak on a slate board with white rice, sweet plantains, salad and sauce" },
-  { src: "/assets/food/gallery/empanada-flauta-platters.webp", alt: "Two empanada platters and a flauta platter with salsa, guacamole and pico de gallo" },
-  { src: "/assets/food/gallery/grilled-chicken-breast-plate.webp", alt: "Grilled chicken breast with white rice, a roasted potato and salad" },
-  { src: "/assets/food/gallery/mexican-tacos.webp", alt: "Mexican tacos on corn tortillas with avocado, pico de gallo and lime" },
-  { src: "/assets/food/gallery/chicken-wings-dips.webp", alt: "Sauced chicken wings with two dipping sauces" },
-  { src: "/assets/food/gallery/birria-tacos.webp", alt: "Birria tacos topped with cilantro, with a cup of consommé" },
-  { src: "/assets/food/gallery/fajita-tacos-corn-tortillas.webp", alt: "Fajita tacos on soft corn tortillas with peppers, onions and guacamole" },
-  { src: "/assets/food/gallery/chicharron-lime.webp", alt: "Chicharrón, crispy fried pork belly, with lime wedges" },
-  { src: "/assets/food/gallery/parrillada-to-go-tray.webp", alt: "Parrillada to-go tray with steak, chorizo, chicken, arepas, yuca, rice and salad" },
-  { src: "/assets/food/gallery/parrillada-board.webp", alt: "Parrillada board of grilled steak, chicken, chorizo, arepas and yuca with rice and red beans" },
+  { src: "/assets/food/gallery/grilled-steak-board-avocado.webp", alt: "Sliced grilled steak on a board with sweet plantains, avocado, an arepa and pickled onions" },
   { src: "/assets/food/gallery/lomo-saltado.webp", alt: "Lomo saltado with red onion and tomato over fries, served with white rice" },
-  { src: "/assets/food/gallery/shredded-beef-quesadilla.webp", alt: "Quesadilla with shredded beef and melted cheese, with crema and pico de gallo" },
   { src: "/assets/food/gallery/grilled-octopus.webp", alt: "Grilled octopus with mango salsa, pico de gallo and pickled red onions" },
-  { src: "/assets/food/gallery/birria-tacos-consome.webp", alt: "Two plates of tacos with guacamole and pickled onions, and a bowl of consommé" },
+  { src: "/assets/food/gallery/parrillada-board.webp", alt: "Parrillada board of grilled steak, chicken, chorizo, arepas and yuca with rice and red beans" },
+  { src: "/assets/food/gallery/mar-y-tierra-taco-salad.webp", alt: "Two Mar y Tierra taco salads with grilled steak and shrimp in crispy tortilla bowls" },
   { src: "/assets/food/gallery/sliders.webp", alt: "Three cheeseburger sliders with grilled onions and a dipping sauce" },
-  { src: "/assets/food/gallery/empanadas-flautas-table.webp", alt: "Empanada platter and flauta platter with guacamole, pico de gallo and salsa" },
+  { src: "/assets/food/gallery/chicharron-chorizo-plate.webp", alt: "Chicharrón and chorizo with a green salad and a lime wedge" },
+  { src: "/assets/food/gallery/birria-tacos.webp", alt: "Birria tacos topped with cilantro, with a cup of consommé" },
+  { src: "/assets/food/gallery/empanada-flauta-platters.webp", alt: "Two empanada platters and a flauta platter with salsa, guacamole and pico de gallo" },
+  { src: "/assets/food/gallery/mexican-tacos.webp", alt: "Mexican tacos on corn tortillas with avocado, pico de gallo and lime" },
+  { src: "/assets/food/gallery/grilled-steak-board-maduros.webp", alt: "Grilled steak on a slate board with white rice, sweet plantains, salad and sauce" },
+  { src: "/assets/food/gallery/grilled-chicken-breast-plate.webp", alt: "Grilled chicken breast with white rice, a roasted potato and salad" },
+  { src: "/assets/food/gallery/quesadilla-sour-cream-salsa.webp", alt: "Quesadilla filled with grilled meat, peppers and onions, with sour cream and red salsa" },
+  { src: "/assets/food/gallery/shredded-beef-quesadilla.webp", alt: "Quesadilla with shredded beef and melted cheese, with crema and pico de gallo" },
+  { src: "/assets/food/gallery/steak-ranchero-chicken-milanesa.webp", alt: "Steak ranchero and chicken milanesa plates with green rice, black beans, guacamole and pico de gallo" },
+  { src: "/assets/food/gallery/parrillada-to-go-tray.webp", alt: "Parrillada to-go tray with steak, chorizo, chicken, arepas, yuca, rice and salad" },
   { src: "/assets/food/gallery/loaded-nachos.webp", alt: "Loaded nachos with jalapeños, crema, guacamole and pico de gallo" },
+  { src: "/assets/food/gallery/fajita-tacos-corn-tortillas.webp", alt: "Fajita tacos on soft corn tortillas with peppers, onions and guacamole" },
+  { src: "/assets/food/gallery/birria-tacos-consome.webp", alt: "Two plates of tacos with guacamole and pickled onions, and a bowl of consommé" },
+  { src: "/assets/food/gallery/chicken-wings-dips.webp", alt: "Sauced chicken wings with two dipping sauces" },
   { src: "/assets/food/gallery/catering-trays-wings-empanadas.webp", alt: "Catering trays of quesadillas with chips, empanadas and chicken wings" },
   { src: "/assets/food/gallery/pupusas-curtido.webp", alt: "Two pupusas with curtido, salsa and a fruit juice" },
+  { src: "/assets/food/gallery/chicharron-lime.webp", alt: "Chicharrón, crispy fried pork belly, with lime wedges" },
+  { src: "/assets/food/gallery/empanadas-flautas-table.webp", alt: "Empanada platter and flauta platter with guacamole, pico de gallo and salsa" },
 ];
 
 const KITCHEN_PHOTOS = [
@@ -63,7 +65,6 @@ const KITCHEN_PHOTOS = [
   { src: "/assets/food/gallery/catering-tray-parrillada.jpg", alt: "Catering tray of grilled parrillada with plantains and potatoes", width: 576, height: 1024 },
   { src: "/assets/food/gallery/steak-quesadillas-plate.jpg", alt: "Grilled steak quesadillas with pico de gallo, sour cream and salsa", width: 768, height: 1024 },
   { src: "/assets/food/gallery/carne-tacos-guacamole.jpg", alt: "Carne asada street tacos topped with guacamole", width: 768, height: 1024 },
-  { src: "/assets/food/gallery/grilled-chicken-rice-plate.jpg", alt: "Grilled chicken plate with rice, roasted potatoes and salad", width: 768, height: 1024 },
   { src: "/assets/food/gallery/burrito-on-grill.jpg", alt: "Burrito grilling with char marks", width: 768, height: 1024 },
   { src: "/assets/food/gallery/family-style-spread.jpg", alt: "Family-style table spread of parrillada, rice, salad and empanadas", width: 768, height: 1024 },
   { src: "/assets/food/gallery/margaritas-chips.jpg", alt: "Margaritas and tortilla chips with salsa at the table", width: 768, height: 1024 },
@@ -73,7 +74,7 @@ const KITCHEN_PHOTOS = [
 const KITCHEN_CLIPS = [
   { src: "/assets/video/picada-steak-board.mp4", poster: "/assets/video/picada-steak-board.jpg", width: 464, height: 848, label: "Picada and a steak board" },
   { src: "/assets/video/flan-caramel.mp4", poster: "/assets/video/flan-caramel.jpg", width: 352, height: 640, label: "Caramel poured over flan" },
-  { src: "/assets/video/steak-board-rice-beans.mp4", poster: "/assets/video/steak-board-rice-beans.jpg", width: 464, height: 848, label: "Steak board with rice and beans" },
+  { src: "/assets/video/steak-board-grilled-potatoes.mp4", poster: "/assets/video/steak-board-grilled-potatoes.jpg", width: 464, height: 848, label: "Steak board with grilled potatoes" },
   { src: "/assets/video/tacos-empanadas-tostones.mp4", poster: "/assets/video/tacos-empanadas-tostones.jpg", width: 464, height: 848, label: "Tacos, empanadas and tostones" },
   { src: "/assets/video/wings-calamari-octopus.mp4", poster: "/assets/video/wings-calamari-octopus.jpg", width: 464, height: 848, label: "Wings, calamari and octopus" },
   { src: "/assets/video/steak-nachos-to-go.mp4", poster: "/assets/video/steak-nachos-to-go.jpg", width: 464, height: 848, label: "Steak nachos packed to go" },
@@ -191,7 +192,7 @@ export default function GalleryPage() {
               both 2 and 4 columns. On phones it moves to the end of the batch, so
               the first image on screen stays a half-width tile and LCP stays fast. */}
           <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
-            {NEW_PHOTOS.map((photo, i) => (
+            {LATEST_PHOTOS.map((photo, i) => (
               <div
                 key={photo.src}
                 className={`relative aspect-[3/4] overflow-hidden rounded-sm border border-line ${i === 0 ? "order-last col-span-2 row-span-2 md:order-none md:aspect-auto" : ""}`}
@@ -201,7 +202,9 @@ export default function GalleryPage() {
                   alt={photo.alt}
                   fill
                   className="object-cover"
-                  sizes={i === 0 ? "(max-width: 768px) 100vw, 50vw" : "(max-width: 768px) 50vw, 25vw"}
+                  sizes={i === 0 ? "(max-width: 767px) 100vw, 50vw" : "(max-width: 767px) 50vw, 25vw"}
+                  // Tiles 1 and 2 open the first row at every width (the lead drops to the end on phones).
+                  priority={i === 1 || i === 2}
                 />
               </div>
             ))}
@@ -234,7 +237,8 @@ export default function GalleryPage() {
             role="region"
             aria-labelledby="kitchen-clips"
             tabIndex={0}
-            className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2"
+            data-poster-group
+            className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto"
           >
             {KITCHEN_CLIPS.map((video) => (
               <div key={video.src} className="w-36 shrink-0 snap-start sm:w-44">
