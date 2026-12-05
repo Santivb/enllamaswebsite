@@ -15,8 +15,8 @@ export const metadata = pageMeta(
 // The first photo is the large lead tile.
 const LATEST_PHOTOS = [
   { src: "/assets/food/gallery/picada-platter.webp", alt: "Picada platter of fried pork, grilled steak, chicken, ribs and yuca over tostones" },
-  { src: "/assets/food/gallery/grilled-steak-board-avocado.webp", alt: "Sliced grilled steak on a board with sweet plantains, avocado, an arepa and pickled onions" },
   { src: "/assets/food/gallery/lomo-saltado.webp", alt: "Lomo saltado with red onion and tomato over fries, served with white rice" },
+  { src: "/assets/food/gallery/grilled-steak-board-avocado.webp", alt: "Sliced grilled steak on a board with sweet plantains, avocado, an arepa and pickled onions" },
   { src: "/assets/food/gallery/grilled-octopus.webp", alt: "Grilled octopus with mango salsa, pico de gallo and pickled red onions" },
   { src: "/assets/food/gallery/parrillada-board.webp", alt: "Parrillada board of grilled steak, chicken, chorizo, arepas and yuca with rice and red beans" },
   { src: "/assets/food/gallery/mar-y-tierra-taco-salad.webp", alt: "Two Mar y Tierra taco salads with grilled steak and shrimp in crispy tortilla bowls" },
@@ -204,7 +204,7 @@ export default function GalleryPage() {
                   className="object-cover"
                   sizes={i === 0 ? "(max-width: 767px) 100vw, 50vw" : "(max-width: 767px) 50vw, 25vw"}
                   // Tiles 1 and 2 open the first row at every width (the lead drops to the end on phones).
-                  priority={i === 1 || i === 2}
+                  preload={i === 1 || i === 2}
                 />
               </div>
             ))}
