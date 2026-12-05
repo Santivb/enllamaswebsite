@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useReducedMotion } from "@/lib/motion";
 
 type GalleryVideoProps = {
@@ -14,7 +14,7 @@ type GalleryVideoProps = {
 /**
  * A gallery clip that only plays while it is actually on screen.
  *
- * The twelve clips on this page come to 26MB. Left on plain `autoPlay` they
+ * The 25 clips on this page come to about 43MB. Left on plain `autoPlay` they
  * all decode and loop whether or not anyone can see them, which on a phone is
  * a lot of data and battery spent on video nobody is watching. There is also
  * no `autoPlay` attribute here at all: playback is driven from the observer,
@@ -28,6 +28,26 @@ type GalleryVideoProps = {
 export default function GalleryVideo({ src, poster, width, height, label }: GalleryVideoProps) {
   const ref = useRef<HTMLVideoElement>(null);
   const reduced = useReducedMotion();
+  const [nearby, setNearby] = useState(false);
+
+  // Browsers fetch a poster as soon as the attribute is set, so with 25 clips on
+  // the page every still would download on first load. The poster is only set
+  // once the clip comes within a screen or so of the viewport.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setNearby(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "800px 0px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const el = ref.current;
@@ -53,11 +73,11 @@ export default function GalleryVideo({ src, poster, width, height, label }: Gall
   }, [reduced]);
 
   return (
-    <div className="group relative mb-4 break-inside-avoid overflow-hidden rounded-sm border border-line">
+    <div className="group relative mb-4 break-inside-avoid overflow-hidden rounded-sm border border-line bg-charcoal">
       <video
         ref={ref}
         src={src}
-        poster={poster}
+        poster={nearby ? poster : undefined}
         width={width}
         height={height}
         className="h-auto w-full"
